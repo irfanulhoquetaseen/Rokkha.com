@@ -11,7 +11,7 @@ Live emergency healthcare finder, concurrency-safe resource reservation, and a s
 
 [![Live App](https://img.shields.io/badge/Live_App-Open-006A4E?style=for-the-badge)](https://web-production-3fb89dc8.up.railway.app)
 [![Video Demo](https://img.shields.io/badge/Video_Demo-Watch-C8102E?style=for-the-badge)](TODO_YOUTUBE_URL)
-[![Hack the Vibe 2026](https://img.shields.io/badge/Hack_the_Vibe-2026-F4B400?style=for-the-badge&labelColor=14201B)](#submission-summary)
+[![TechArenaX Vibe Coding Challenge](https://img.shields.io/badge/TechArenaX-Vibe_Coding_Challenge-F4B400?style=for-the-badge&labelColor=14201B)](#submission-summary)
 
 ![Next.js](https://img.shields.io/badge/Next.js-16-000000?logo=nextdotjs&logoColor=white)
 ![React](https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=black)
@@ -25,7 +25,7 @@ Live emergency healthcare finder, concurrency-safe resource reservation, and a s
 
 </div>
 
-> *Formerly JibonSetu.* Repository: https://github.com/irfanulhoquetaseen/jibonsetu
+> *Formerly JibonSetu.* Repository: https://github.com/irfanulhoquetaseen/Rokkha.com
 
 > **Demo Notice:** Seeded hospitals are fictional facilities (`isDemo = true`) and do not represent real hospital availability. They are marked with a `"ডেমো"` / `"Demo"` badge in the header and on each demo hospital card.
 
@@ -78,8 +78,9 @@ Live emergency healthcare finder, concurrency-safe resource reservation, and a s
 | Field | Details |
 |---|---|
 | **Project Title** | Rokkha (রক্ষা), formerly JibonSetu |
-| **Selected Track** | World Problem Solver |
-| **Advanced Challenges** | **A05** Concurrency & Transaction Management · **A01** Real-Time Data Synchronization |
+| **Challenge** | TechArenaX Vibe Coding Challenge, Season 01 |
+| **Selected Theme & Category** | Theme 02 Connect Communities: Civic Services & Local Solutions |
+| **Engineering Highlights** | **A05** Concurrency & Transaction Management · **A01** Real-Time Data Synchronization |
 | **Problem Statement** | During medical emergencies in Bangladesh, families waste critical minutes going hospital to hospital without knowing where an ICU bed, compatible blood bag, antivenom, rabies vaccine, or on-duty specialist is actually available. Rokkha ranks nearby facilities by live clinical capability, distance, and freshness, lets citizens atomically hold a needed resource for 30 minutes, and synchronizes every hold and triage update live between citizens, hospital staff, and administrators. |
 | **Intended Users** | Families and bystanders in emergencies (public, no login to search), hospital staff managing beds/specialists/arrivals, and platform administrators overseeing hospitals, users, audit logs, and unmet demand. |
 
