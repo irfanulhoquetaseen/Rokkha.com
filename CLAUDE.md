@@ -1,10 +1,10 @@
 # JibonSetu — Project Constitution (read fully before every task)
 
 ## 0. Context
-- Event: "Hack the Vibe 2026" solo vibe-coding championship (CodeArenaX). Hard deadline: 26 Nov 2026. Judges test the LIVE site with hidden test cases and ask technical questions.
-- Track: **World Problem Solver**.
-- Declared advanced challenges: **A05 Concurrency & Transaction Management** and **A01 Real-Time Data Synchronization**.
-- Scoring: 60 marks mandatory (M01–M08) + 40 marks for the two challenges. Verified behavior beats visual polish. Every feature must really work end to end — no fake data flows, no mocked endpoints, no "coming soon" buttons.
+- Event: TechArenaX Vibe Coding Challenge, Season 01. Submission window: 7-10 Dec 2026. Judges test the LIVE site and review code quality, UI/UX and accessibility.
+- Theme: **Connect Communities** (Civic Services & Local Solutions).
+- Engineering highlights: concurrency-safe reservations (A05) and real-time sync (A01).
+- Scoring: Problem Solving 25, Functionality 25, UI/UX & Accessibility 20, Innovation 15, Code Quality 10, Demo 5. Verified behavior beats visual polish.
 - Developer machine: Windows 11, PowerShell, Node 24. All npm scripts must work on Windows (no bash-only syntax; use cross-platform tools).
 
 ## 1. Product
