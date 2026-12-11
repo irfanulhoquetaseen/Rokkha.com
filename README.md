@@ -9,8 +9,8 @@
 
 Live emergency healthcare finder, concurrency-safe resource reservation, and a sourced first-aid guide for Bangladesh.
 
-[![Live App](https://img.shields.io/badge/Live_App-Open-006A4E?style=for-the-badge)](https://web-production-3fb89dc8.up.railway.app)
-[![Video Demo](https://img.shields.io/badge/Video_Demo-Watch-C8102E?style=for-the-badge)](TODO_YOUTUBE_URL)
+[![Live App](https://img.shields.io/badge/Live_App-Open-006A4E?style=for-the-badge)](https://rokkhacom-production.up.railway.app)
+[![Video Demo](https://img.shields.io/badge/Video_Demo-Watch-C8102E?style=for-the-badge)](https://youtu.be/NBqEHsaQiPM)
 [![TechArenaX Vibe Coding Challenge](https://img.shields.io/badge/TechArenaX-Vibe_Coding_Challenge-F4B400?style=for-the-badge&labelColor=14201B)](#submission-summary)
 
 ![Next.js](https://img.shields.io/badge/Next.js-16-000000?logo=nextdotjs&logoColor=white)
@@ -21,7 +21,7 @@ Live emergency healthcare finder, concurrency-safe resource reservation, and a s
 ![Socket.io](https://img.shields.io/badge/Socket.io-4.8-010101?logo=socketdotio&logoColor=white)
 ![Tests](https://img.shields.io/badge/tests-313_passing-006A4E)
 
-[Live App](https://web-production-3fb89dc8.up.railway.app) · [Video Demo](TODO_YOUTUBE_URL) · [Judge Guide](docs/JUDGE_GUIDE.md) · [Architecture](docs/ARCHITECTURE.md) · [Testing](docs/TESTING.md)
+[Live App](https://rokkhacom-production.up.railway.app) · [Video Demo](https://youtu.be/NBqEHsaQiPM) · [Judge Guide](docs/JUDGE_GUIDE.md) · [Architecture](docs/ARCHITECTURE.md) · [Testing](docs/TESTING.md)
 
 </div>
 
@@ -124,7 +124,7 @@ Walk-through scripts for all items are in [`docs/JUDGE_GUIDE.md`](docs/JUDGE_GUI
 | **M06** Error & Edge-Case Handling | `src/lib/errors.ts`, `src/server/reservations/{reserve,alternatives}.ts`, `src/server/admin/csv-import.ts`, `src/components/realtime/` | Double-click Hold (idempotency returns 1 hold), reserve `0`-stock row (`409 SOLD_OUT` + 3 alternatives), hit `409` staff conflict or CSV row errors, `/first-aid/NOPE` → 404, DevTools offline → online recovery. |
 | **M07** Responsive UI & Accessibility | `src/app/layout.tsx`, `src/components/`, `src/lib/i18n/`, `src/lib/validation/phone.ts` | Inspect `/`, `/find`, `/staff`, `/admin` at `360×800` & `1440×900` (`0` overflow, `≥ 44 px` touch targets, `<label>`/`role="alert"` semantics), test `12345` phone validation, toggle `বাংলা ↔ English` and light/dark theme, verify the header `Demo` popover & cited first aid. |
 | **M08** Deployment & Documentation | `server.ts`, `src/app/api/health/route.ts`, `package.json`, `scripts/demo-race.ts`, `README.md`, `docs/` | Open live Railway `/api/health` (`{"status":"ok","db":"up"}`) and `/status` (Socket.io connected), and follow [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md), [`docs/JUDGE_GUIDE.md`](docs/JUDGE_GUIDE.md), and [`docs/TESTING.md`](docs/TESTING.md). |
-| **A05** Concurrency & Transaction Management | `src/server/reservations/{reserve,transition,stock,sweeper,state-machine}.ts`, `src/server/admin/hospitals.ts` | Run `npm run demo:race -- --url https://web-production-3fb89dc8.up.railway.app --hospital dhanmondi-care-general --resource ICU_BED --n 20 --set-available 1` → **1 HELD, 19 SOLD_OUT**. |
+| **A05** Concurrency & Transaction Management | `src/server/reservations/{reserve,transition,stock,sweeper,state-machine}.ts`, `src/server/admin/hospitals.ts` | Run `npm run demo:race -- --url https://rokkhacom-production.up.railway.app --hospital dhanmondi-care-general --resource ICU_BED --n 20 --set-available 1` → **1 HELD, 19 SOLD_OUT**. |
 | **A01** Real-Time Data Synchronization | `src/server/realtime/{io,rooms,registry,publish}.ts`, `src/components/realtime/` | Hold in Window A → Window B `/find` updates `< 1 s`; edit same row in two `/staff` tabs → `409 CONFLICT` Reload/Re-apply UI. |
 
 ---
